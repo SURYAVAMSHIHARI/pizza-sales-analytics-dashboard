@@ -8,7 +8,8 @@ An end-to-end Business Intelligence and Data Analytics portfolio project analyzi
 
 * **Archive:** `pizza.zip` (5.25 MB compressed / 12.64 MB uncompressed | 22 Entries)
 
-pizza/
+Pizza-Sales-Analysis/
+│
 ├── Assets/
 │   └── Pizza Sales Images/
 │       ├── delivery-man.png
@@ -22,15 +23,20 @@ pizza/
 │       ├── profit-growth.png
 │       ├── star.png
 │       └── test.png
+│
 ├── Dashboard/
 │   └── PIZZA SALES REPORT.pbix
+│
 ├── Data/
 │   ├── pizza_sales (2).csv
 │   └── pizza_sales_excel_file (1).xlsx
+│
 ├── Project_Requirements/
 │   └── Project_Requirements.docx
+│
 └── SQL QUERIES/
     └── PIZZA SALES SQL QUERIES (1).docx
+
 ```
 
 ---
